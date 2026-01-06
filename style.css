@@ -1,5 +1,5 @@
 :root {
-    --main-color: #eab308; /* أصفر ذهبي هادئ */
+    --main-color: #eab308; 
     --dark-bg: #121212;
     --light-bg: #1e1e1e;
     --text-color: #f8f9fa;
@@ -23,22 +23,17 @@ body {
     color: var(--text-color);
     overflow-x: hidden;
 }
-
-/* Navbar المطور */
 .navbar {
     position: fixed;
     top: 0;
     width: 100%;
-    /* باكجراوند ثابت وشيك مع انحناء خفيف من الأسفل */
     background: rgba(20, 20, 20, 0.95); 
     padding: 15px 0;
     z-index: 1000;
-    border-bottom: 2px solid var(--main-color); /* خط ذهبي رفيع تحت الناف بار */
+    border-bottom: 2px solid var(--main-color); 
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
     transition: var(--transition);
 }
-
-/* لجعل اللوجو والناف بار يظهروا بشكل أوضح */
 .navbar .container {
     width: 92%;
     max-width: 1300px;
@@ -47,11 +42,9 @@ body {
     justify-content: space-between;
     align-items: center;
 }
-
-/* تعديل بسيط عند التمرير (إختياري) */
 .navbar.scrolled {
     padding: 10px 0;
-    background: #000000e4; /* يتحول للأسود الصريح عند النزول */
+    background: #000000e4; 
 }
 
 .logo {
@@ -97,8 +90,6 @@ body {
     color: var(--main-color);
     cursor: pointer;
 }
-
-/* Side Menu (Mobile Dropdown) */
 .side-menu {
     position: fixed;
     top: -110%;
@@ -153,7 +144,6 @@ body {
     letter-spacing: 1px;
     text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
 }
-/* Hero Section */
 .hero {
     height: 100vh;
     position: relative;
@@ -163,13 +153,11 @@ body {
     text-align: center;
     padding: 0 20px;
 }
-
-/* حاوية الصورة */
 .hero {
     position: relative;
     height: 100vh;
     width: 100%;
-    overflow: hidden; /* ضروري لمنع الصورة من الخروج عن الحدود أثناء الأنيميشن */
+    overflow: hidden; 
     display: flex;
     align-items: center;
     justify-content: center;
@@ -183,11 +171,8 @@ body {
     height: 100%;
     background: url('images/pexels-tr-ng-nguy-n-thanh-2150411289-34884352.jpg') no-repeat center center/cover;
     z-index: -1;
-    /* إضافة الأنيميشن هنا */
     animation: zoomBackground 10s infinite alternate ease-in-out;
 }
-
-/* طبقة التعتيم مع تأثير تدرج لزيادة الفخامة */
 .overlay {
     position: absolute;
     top: 0;
@@ -201,8 +186,6 @@ body {
     );
     z-index: 0;
 }
-
-/* كود الأنيميشن (تكبير وتصغير هادئ) */
 @keyframes zoomBackground {
     0% {
         transform: scale(1);
@@ -226,7 +209,7 @@ body {
 }
 
 .hero-content h1 {
-    font-size: clamp(32px, 6vw, 65px); /* حجم خط متغير حسب الشاشة */
+    font-size: clamp(32px, 6vw, 65px); 
     font-weight: 900;
     line-height: 1.2;
     margin-bottom: 30px;
@@ -277,15 +260,11 @@ body {
     background: white;
     color: black;
 }
-
-/* Mobile Responsiveness */
 @media (max-width: 992px) {
     .nav-links { display: none; }
     .menu-btn { display: block; }
     .hero-content { text-align: center; }
 }
-
-/* Animations */
 .animate-text {
     opacity: 0;
     transform: translateY(40px);
@@ -301,10 +280,8 @@ body {
         transform: translateY(0);
     }
 }
-/* About Section - Modern Grid Style */
 .about {
     padding: 120px 0;
-    /* تفتيح الخلفية لرمادي غامق فخم بدلاً من الأسود */
     background: linear-gradient(135deg, #222222 0%, #2d2d2d 100%);
     color: #fff;
     overflow: hidden;
@@ -318,12 +295,10 @@ body {
 
 .about-grid {
     display: grid;
-    grid-template-columns: 0.9fr 1.1fr; /* تقسيم غير متساوي للفخامة */
+    grid-template-columns: 0.9fr 1.1fr; 
     gap: 70px;
     align-items: center;
 }
-
-/* الصورة  */
 .about-media {
     position: relative;
 }
@@ -341,7 +316,6 @@ body {
     display: block;
     box-shadow: 0 30px 60px rgba(0,0,0,0.4);
 }
-/* المحتوى جهة اليمين */
 .section-tag {
     color: var(--main-color);
     font-weight: 700;
@@ -367,8 +341,6 @@ body {
     margin-bottom: 40px;
     line-height: 1.6;
 }
-
-/* شبكة المميزات (Mosaic) */
 .features-mosaic {
     display: grid;
     gap: 20px;
@@ -421,8 +393,6 @@ body {
     font-style: italic;
     color: #bbb;
 }
-
-/* Mobile */
 @media (max-width: 992px) {
     .about-grid {
         grid-template-columns: 1fr;
@@ -439,10 +409,8 @@ body {
     }
 
 }
-/* Services Section - 3D Modern Style */
 .services {
     padding: 120px 0;
-    /* خلفية رمادية فخمة تتماشى مع الطلب */
     background: linear-gradient(180deg, #2d2d2d41 0%, #252525 100%);
     perspective: 1000px;
 }
@@ -482,14 +450,12 @@ body {
     font-size: 18px;
 }
 
-/* شبكة الخدمات */
 .services-wrapper {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 30px;
 }
 
-/* الكارت السحري (Flip Effect) */
 .service-box {
     height: 400px;
     cursor: pointer;
@@ -517,8 +483,6 @@ body {
     overflow: hidden;
     border: 1px solid rgba(255, 255, 255, 0.1);
 }
-
-/* واجهة الكارت */
 .box-front {
     z-index: 2;
 }
@@ -551,8 +515,6 @@ body {
     color: #fff;
     font-weight: 700;
 }
-
-/* ظهر الكارت */
 .box-back {
     background: #1a1a1a;
     transform: rotateY(180deg);
@@ -594,8 +556,6 @@ body {
     color: var(--main-color);
     font-size: 12px;
 }
-
-/* انميشن الظهور */
 .reveal-up {
     opacity: 0;
     transform: translateY(50px);
@@ -606,8 +566,6 @@ body {
     opacity: 1;
     transform: translateY(0);
 }
-
-/* Responsiveness */
 @media (max-width: 1024px) {
     .services-wrapper { grid-template-columns: repeat(2, 1fr); }
 }
@@ -616,10 +574,9 @@ body {
     .services-wrapper { grid-template-columns: 1fr; }
     .service-box { height: 350px; }
 }
-/* Gallery Section Styles */
 .gallery {
     padding: 100px 0;
-    background: #2e2e2e; /* رمادي متناسق مع السكاشن السابقة */
+    background: #2e2e2e; 
 }
 
 .gallery .container {
@@ -633,7 +590,6 @@ body {
     margin-bottom: 50px;
 }
 
-/* أزرار الفلترة */
 .filter-controls {
     display: flex;
     justify-content: center;
@@ -656,8 +612,6 @@ body {
     background: var(--main-color);
     color: #000;
 }
-
-/* شبكة المعرض */
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -684,8 +638,6 @@ body {
     transform: scale(1.1);
     filter: brightness(0.7);
 }
-
-/* استايل الفيديوهات */
 .gallery-item.video {
     background: #000;
 }
@@ -705,22 +657,17 @@ body {
     align-items: center;
     gap: 8px;
 }
-
-/* إخفاء العناصر بناءً على الفلترة */
 .gallery-item.hide {
     display: none;
 }
 
-/* ريسبونسف */
 @media (max-width: 768px) {
     .gallery-grid {
         grid-template-columns: 1fr;
     }
 }
-/* Why Choose Us Section Styles */
 .why-us {
     padding: 120px 0;
-    /* خلفية رمادية فخمة مع "باترن" خفيف جداً */
     background: #252525;
     background-image: radial-gradient(rgba(234, 178, 8, 0.195) 1px, transparent 1px);
     background-size: 30px 30px;
@@ -756,15 +703,12 @@ body {
     margin: auto;
     font-size: 18px;
 }
-
-/* شبكة الكروت */
 .why-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 30px;
 }
 
-/* تصميم الكارت */
 .why-card {
     background: rgba(255, 255, 255, 0.03);
     padding: 40px 30px;
@@ -812,8 +756,6 @@ body {
     line-height: 1.7;
     font-size: 15px;
 }
-
-/* ريسبونسف */
 @media (max-width: 1024px) {
     .why-grid { grid-template-columns: repeat(2, 1fr); }
 }
@@ -822,7 +764,6 @@ body {
     .why-grid { grid-template-columns: 1fr; }
     .why-us { padding: 80px 0; }
 }
-/* Contact Section Styles */
 .contact {
     padding: 120px 0;
     background: linear-gradient(135deg, #2d2d2d 0%, #1e1e1e 100%);
@@ -839,8 +780,6 @@ body {
     gap: 50px;
     align-items: start;
 }
-
-/* كروت المعلومات */
 .info-card {
     background: rgba(255, 255, 255, 0.03);
     padding: 30px;
@@ -887,8 +826,6 @@ body {
     background: #25d366;
     color: #fff;
 }
-
-/* المودرن فورم */
 .modern-form {
     background: #1a1a1a;
     padding: 40px;
@@ -944,7 +881,6 @@ body {
     100% { transform: scale(1); }
 }
 
-/* Responsiveness */
 @media (max-width: 992px) {
     .contact-wrapper { grid-template-columns: 1fr; }
 }
@@ -957,7 +893,6 @@ body {
 .wa-link:hover {
     color: #fff !important;
 }
-/* Footer Advanced Styling */
 .footer {
     background-color: #111111;
     color: #ffffff;
@@ -1039,28 +974,23 @@ body {
     color: var(--main-color);
     padding-right: 8px;
 }
-
-/* تنسيق روابط الاتصال في الفوتر */
 .footer-contact-link {
-    color: #ccc; /* لون رمادي فاتح هادي */
-    text-decoration: none; /* إلغاء الخط تحت الرقم */
+    color: #ccc; 
+    text-decoration: none; 
     transition: 0.3s ease;
     font-size: 16px;
 }
 
 .footer-contact-link:hover {
-    color: var(--main-color); /* يقلب ذهبي لما تلمسيه بالماوس */
-    padding-right: 5px; /* حركة بسيطة يمين لما يتلمس */
+    color: var(--main-color); 
+    padding-right: 5px; 
 }
-
-/* لجعل الأيقونة والرقم على خط واحد دائماً */
 .contact-item {
     display: flex;
     align-items: center;
     gap: 12px;
     margin-bottom: 15px;
 }
-/* Bottom Bar */
 .footer-bottom {
     padding-top: 30px;
     border-top: 1px solid #222;
@@ -1092,8 +1022,6 @@ body {
     text-shadow: 0 0 10px rgba(234, 179, 8, 0.5);
     color: #fff;
 }
-
-/* Responsiveness */
 @media (max-width: 992px) {
     .footer-grid {
         grid-template-columns: 1fr 1fr;
@@ -1115,5 +1043,82 @@ body {
     .footer-bottom {
         flex-direction: column;
         text-align: center;
+    }
+}
+.floating-actions {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 9999; 
+}
+.floating-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 28px;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    position: relative;
+}
+.whatsapp-btn {
+    background-color: #25d366;
+}
+.phone-btn {
+    background-color: var(--main-color);
+    color: #000; 
+}
+.btn-text {
+    position: absolute;
+    right: 75px;
+    background-color: #333;
+    color: #fff;
+    padding: 6px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.floating-btn:hover .btn-text {
+    opacity: 1;
+    visibility: visible;
+    right: 70px;
+}
+
+.floating-btn:hover {
+    transform: scale(1.1) translateY(-5px);
+}
+@keyframes pulse-phone {
+    0% { box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.7); }
+    70% { box-shadow: 0 0 0 15px rgba(234, 179, 8, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(234, 179, 8, 0); }
+}
+.phone-btn {
+    animation: pulse-phone 2s infinite;
+}
+@media (max-width: 768px) {
+    .floating-actions {
+        bottom: 20px;
+        right: 20px;
+        gap: 10px;
+    }
+    .floating-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+    }
+    .btn-text {
+        display: none; 
     }
 }
